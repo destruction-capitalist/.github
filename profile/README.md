@@ -6,4 +6,4 @@ Software for those who free themselves. Closed to capital, the State and hierarc
 - Programas para quienes se emancipan. Cerrados al capital, al Estado y a las jerarquías.
 - Programaro por tiuj, kiuj emancipiĝas. Fermita al la kapitalo, la ŝtato kaj la hierarkioj.
 
-[License / Licence / Licencia / Permesilo](https://destruction-capitalist.github.io/licence/) · [Source](https://github.com/destruction-capitalist/licence)
+[License / Licence / Licencia / Permesilo](https://gitliberty.pages.unionlibertaireanarchiste.org/licence/) · [Source](https://github.com/destruction-capitalist/licence)
